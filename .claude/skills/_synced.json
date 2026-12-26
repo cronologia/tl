@@ -22,8 +22,8 @@
   },
   {
    "name": "data-edit",
-   "sha256": "0a40723b6db179f08600d5912ab0150ab4950ae250d08ddbd48b870612f6602e",
-   "bytes": 2550
+   "sha256": "a3a5b76163c5ceebca98ae629f12aa5ad17012969ffc3dce3471f3bbea717b89",
+   "bytes": 2755
   },
   {
    "name": "dossier-research",
@@ -57,8 +57,8 @@
   },
   {
    "name": "sourcing-rules",
-   "sha256": "d21c026f4c907607f2712be4a17c3bdea7af06782abaf0ea52bdce0b827961fd",
-   "bytes": 8070
+   "sha256": "e211d5787f8197ef65ea624ec4597a266f7f205aadc6d061f68a1131781e2579",
+   "bytes": 8242
   }
  ]
 }
