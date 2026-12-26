@@ -2,12 +2,12 @@
  "_comment": "GENERATED — vendored copies of cronologia/core skills/. Do not edit here; edit in cronologia/core and re-run core/tools/sync-skills.py. Verify with --check.",
  "source": "cronologia/core",
  "sourcePath": "skills/",
- "syncedAt": "2026-09-26",
+ "syncedAt": "2026-12-26",
  "tool": "core/tools/sync-skills.py",
  "skills": [
   {
    "name": "adopt-template",
-   "sha256": "886c89e7615ed9b6f51b06cb95e34a21d504d7dcabbe969a643f6a629a008250",
+   "sha256": "c8f51c2d5bb4e602a04e11eba5a4c326650f801863ab9132b8ba83363b373ca5",
    "bytes": 2741
   },
   {
@@ -22,8 +22,8 @@
   },
   {
    "name": "data-edit",
-   "sha256": "9b0b61534bd8d084926cf23502dfb4d18cb666e3b4353695fe0f0c1b6a6bff29",
-   "bytes": 2132
+   "sha256": "eef9f4a0c048080593d6c225093cb74429a4e4e7bbed6b5191f4a93dfbfb248e",
+   "bytes": 2192
   },
   {
    "name": "dossier-research",
@@ -52,13 +52,13 @@
   },
   {
    "name": "release-work",
-   "sha256": "079df50ec302e80d706be5333f2a9ef2555a9a184d9e941dad84c9baf32982b4",
+   "sha256": "a2513746b5147bb28ca86be64523fa1422223a0b3ffb888e987dc5a6663bf4c2",
    "bytes": 2087
   },
   {
    "name": "sourcing-rules",
-   "sha256": "c53669891e4b39d279d0b308b9129488eb9041d406d7cf828185c517f8001edd",
-   "bytes": 7292
+   "sha256": "d9d81ce19fe5b503ffdd80006c132bfdc60e97fdb9ca065791272f44f8276574",
+   "bytes": 7353
   }
  ]
 }

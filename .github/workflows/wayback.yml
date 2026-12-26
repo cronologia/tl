@@ -92,3 +92,16 @@ jobs:
             -d '{"ref":"main"}'
           echo "deploy.yml dispatched for $GITHUB_REPOSITORY"
 
+      # One site asks for the whole family: GitHub switches a scheduled workflow
+      # off after 60 days without a commit, and nothing else reports it.
+      - uses: actions/checkout@v4
+        if: always()
+        with:
+          repository: cronologia/core
+          path: .core-template
+
+      - name: Look for workflows GitHub has switched off (core#143)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .core-template/tools/disabled-workflows.py

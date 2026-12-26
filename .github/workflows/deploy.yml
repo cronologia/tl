@@ -3,7 +3,7 @@ name: Build & deploy
 # Validates the data, rebuilds the site, checks that committed docs/ is in sync,
 # and (on the default branch) deploys docs/ to GitHub Pages.
 #
-# The `build` job (validate + test + build + drift check) always runs and gates
+# The `build` job (validate + build + test + drift check) always runs and gates
 # every push/PR. The `deploy` job is opt-in: it only runs once GitHub Pages is
 # enabled AND the repo variable ENABLE_PAGES is set to "true". This keeps the
 # default branch green until Pages is turned on, instead of failing on a 404
@@ -41,11 +41,12 @@ jobs:
       - name: Validate data
         run: node scripts/validate-data.js
 
-      - name: Run tests
-        run: node --test
-
       - name: Build
         run: node build.js
+
+      # After the build: some tests read the built docs/ (core#160).
+      - name: Run tests
+        run: node --test
 
       - name: Check docs/ is in sync with the build
         run: |
