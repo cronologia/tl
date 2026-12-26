@@ -345,6 +345,12 @@
       "timestamp": "20260824073027",
       "checkedAt": "2026-08-24"
     },
+    "https://periodicos.puc-rio.br/pesquisasemteologia/article/download/1525/968/6567": {
+      "refId": "pucrio-boff-debate-2022",
+      "archiveUrl": "https://web.archive.org/web/20261226142725/https://periodicos.puc-rio.br/pesquisasemteologia/article/download/1525/968/6567",
+      "timestamp": "20261226142725",
+      "checkedAt": "2026-12-26"
+    },
     "https://perspectivasonline.com.br/": {
       "archiveUrl": "https://web.archive.org/web/20260516051602/https://perspectivasonline.com.br/",
       "timestamp": "20260516051602",
@@ -391,6 +397,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-20T11:59:11.729Z"
+    },
+    "https://revistas.celam.org/index.php/boletin/article/download/1971/1868/4159": {
+      "refId": "celam-boletin-sucre-1972",
+      "archiveUrl": "https://web.archive.org/web/20261226142700/https://revistas.celam.org/index.php/boletin/article/download/1971/1868/4159",
+      "timestamp": "20261226142700",
+      "checkedAt": "2026-12-26"
     },
     "https://rocco.com.br/produto/calendario-do-poder/": {
       "archiveUrl": "https://web.archive.org/web/20251205082631/https://rocco.com.br/produto/calendario-do-poder/",
