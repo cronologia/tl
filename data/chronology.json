@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/tl/",
-    "lastUpdated": "2026-07-20",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "This is a work-in-progress dataset compiled from public sources (see references). Liberation Theology is a politically and theologically contested subject: contested claims are attributed to their authors, never asserted in the site's own voice, and dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome."
   },
   "facts": [
@@ -14,7 +14,7 @@
       "label": "What it is",
       "value": "A family of Latin American theologies interpreting Christian faith from the experience of the poor and oppressed — a current of thought, not an organization with members or a headquarters.",
       "sources": [
-        "wikipedia-en",
+        "wikipedia-latam",
         "britannica"
       ]
     },
@@ -22,7 +22,7 @@
       "label": "Emerged",
       "value": "1968–1971 — from the reception of the Second Vatican Council at the 1968 Medellín conference (CELAM II) to Gustavo Gutiérrez's foundational book (Lima, 1971).",
       "sources": [
-        "wikipedia-en",
+        "wikipedia-latam",
         "britannica"
       ]
     },
@@ -36,10 +36,10 @@
     },
     {
       "label": "Core theme",
-      "value": "The '[[preferential-option|preferential option for the poor]]', consolidated by the CELAM conferences of Medellín (1968) and Puebla (1979).",
+      "value": "The '[[preferential-option|preferential option for the poor]]': a chapter title of the CELAM document of Puebla (1979), which says it takes up the position of Medellín (1968); Medellín's own words were 'effective preference to the poorest and most needy sectors'.",
       "sources": [
-        "wikipedia-en",
-        "puebla-doc"
+        "puebla-doc",
+        "medellin-doc"
       ]
     },
     {
@@ -56,7 +56,7 @@
       "verified": false,
       "sources": [
         "wikipedia-pt",
-        "wikipedia-en"
+        "wikipedia-latam"
       ]
     }
   ],
@@ -69,8 +69,7 @@
       "title": "CELAM founded",
       "text": "At the First General Conference of the Latin American Episcopate (Rio de Janeiro, 25 July–4 August 1955), convoked by Pius XII through the apostolic letter 'Ad Ecclesiam Christi', the bishops resolved to create the Latin American Episcopal Council; Pius XII approved its canonical constitution on 2 November 1955, with headquarters in Bogotá.",
       "sources": [
-        "celam-founding-adn",
-        "aciprensa-lopez-trujillo"
+        "celam-founding-adn"
       ]
     },
     {
@@ -93,7 +92,7 @@
       "title": "Second Vatican Council opens",
       "text": "The Council (1962–1965) opens the space that Latin American bishops later 'receive' at Medellín.",
       "sources": [
-        "wikipedia-en",
+        "john23-opening-1962",
         "britannica"
       ]
     },
@@ -103,10 +102,11 @@
       "dateVerified": true,
       "place": "Bogotá, Colombia",
       "title": "Camilo Torres laicized; leads the Frente Unido",
-      "text": "Having co-founded Latin America's first sociology faculty at the Universidad Nacional after studying at Louvain, Torres asked to be reduced to lay status amid conflict with Cardinal Concha and gave his final Mass at the Church of San Diego, devoting himself to the Frente Unido popular-front movement whose weekly newspaper had launched that August. Months later he joined the ELN guerrilla.",
+      "text": "Having co-founded Latin America's first sociology faculty at the Universidad Nacional after studying at Louvain, Torres asked to be reduced to lay status amid conflict with Cardinal Concha and gave his final Mass at the Church of San Diego, devoting himself to the Frente Unido popular-front movement, whose newspaper of the same name first appeared on 26 August 1965. Months later he joined the ELN guerrilla. (Peoples Dispatch dates the final Mass to 24 June.)",
       "sources": [
         "banrepcultural-torres",
-        "wikipedia-torres"
+        "wikipedia-torres",
+        "peoples-dispatch-torres-return"
       ]
     },
     {
@@ -161,10 +161,11 @@
       "dateVerified": true,
       "place": "Bogotá / Medellín, Colombia",
       "title": "CELAM II (Medellín)",
-      "text": "Paul VI opens the conference in Bogotá on 24 August (first papal visit to Latin America); working sessions in Medellín 26 August – 6 September adopt the language of 'institutionalized violence' and the option for the poor.",
+      "text": "Paul VI opens the conference in Bogotá on 24 August (first papal visit to Latin America). The working sessions in Medellín, 26 August – 6 September, describe a situation that 'may be called institutionalized violence' and ask for a distribution of church effort that gives 'effective preference to the poorest and most needy sectors'. The formula 'preferential option for the poor' is a chapter title of the later Puebla document (1979), which credits Medellín with that option.",
       "sources": [
         "wikipedia-medellin",
-        "medellin-doc"
+        "medellin-doc",
+        "puebla-doc"
       ]
     },
     {
@@ -199,7 +200,7 @@
       "dateVerified": true,
       "place": "São Félix do Araguaia, Brazil",
       "title": "Casaldáliga becomes bishop",
-      "text": "Paul VI named Pedro Casaldáliga prelate of São Félix and titular bishop of Altava on 27 August 1971; he received episcopal ordination on 23 October 1971 (principal consecrator Fernando Gomes dos Santos, Archbishop of Goiânia), beginning his emblematic 'church of the poor' prelature in the Araguaia (served 1971–2005). On the same occasion he issued his first pastoral letter, 'Uma Igreja da Amazônia em conflito com o latifúndio e a marginalização social', denouncing land conflict and the marginalization of Indigenous peoples and peasants — printed clandestinely under the dictatorship.",
+      "text": "Paul VI named Pedro Casaldáliga prelate of São Félix and titular bishop of Altava on 27 August 1971; he received episcopal ordination on 23 October 1971 (principal consecrator Fernando Gomes dos Santos, Archbishop of Goiânia), beginning his emblematic 'church of the poor' prelature in the Araguaia (served 1971–2005). On the same occasion he issued his first pastoral letter, 'Uma Igreja da Amazônia em conflito com o latifúndio e a marginalização social', denouncing land conflict and the marginalization of Indigenous peoples and peasants. (Reported to have been printed clandestinely under the dictatorship — to verify: none of the sources cited here says so.)",
       "sources": [
         "catholic-hierarchy-casaldaliga",
         "cnbb-casaldaliga-obit",
@@ -221,14 +222,15 @@
     },
     {
       "year": 1972,
-      "date": "1972-11-22",
+      "date": "1972-11-21",
       "dateVerified": true,
       "place": "Sucre, Bolivia",
       "title": "López Trujillo elected CELAM secretary-general",
-      "text": "Alfonso López Trujillo was elected secretary-general of CELAM at Sucre, Bolivia, on 22 November 1972; from this post (and the CELAM presidency from 1979) he became, in the widely held reading, the leading intra-Latin-American institutional opponent of liberation theology.",
+      "text": "Alfonso López Trujillo was elected secretary-general of CELAM on Tuesday 21 November 1972, during the council's 14th assembly at Sucre, Bolivia (15–22 November), according to CELAM's own bulletin. From this post (and the CELAM presidency from 1979) he became, in the widely held reading, the leading intra-Latin-American institutional opponent of liberation theology.",
       "sources": [
-        "aciprensa-lopez-trujillo",
-        "wikipedia-en"
+        "celam-boletin-sucre-1972",
+        "wikipedia-latam",
+        "vatican-lopeztrujillo-funeral"
       ]
     },
     {
@@ -241,7 +243,7 @@
       "sources": [
         "oexplorador-assmann",
         "clacso-aporte",
-        "wikipedia-en"
+        "wikipedia-pt-assmann"
       ]
     },
     {
@@ -258,11 +260,11 @@
     },
     {
       "year": 1975,
-      "date": "1975-01",
-      "dateVerified": false,
+      "date": "1975-01-06/08",
+      "dateVerified": true,
       "place": "Vitória, Brazil",
       "title": "First Interecclesial Meeting of the CEBs",
-      "text": "The first national encounter of comunidades eclesiais de base gathered about 70 delegates from a dozen states, growing out of a January 1974 conversation involving Frei Betto, auxiliary bishop Luiz Gonzaga Fernandes and historian Eduardo Hoornaert. Betto became a leading organizer of these periodic meetings and a widely read popularizer of the CEBs. (Movement records; exact dates not archival.)",
+      "text": "The first national encounter of comunidades eclesiais de base gathered about 70 delegates from a dozen states, growing out of a January 1974 conversation involving Frei Betto, auxiliary bishop Luiz Gonzaga Fernandes and historian Eduardo Hoornaert. Betto became a leading organizer of these periodic meetings and a widely read popularizer of the CEBs. (Dates from the movement's own records.)",
       "sources": [
         "cebs-intereclesiais",
         "wikipedia-betto"
@@ -347,7 +349,7 @@
     },
     {
       "year": 1984,
-      "date": "1984",
+      "date": "1984-02-04",
       "dateVerified": true,
       "place": "Rome / Nicaragua",
       "title": "Cardenal suspended a divinis",
@@ -373,10 +375,11 @@
       "dateVerified": true,
       "place": "Rome, Vatican",
       "title": "Boff's colloquy with the CDF over 'Church: Charism and Power'",
-      "text": "Leonardo Boff was summoned to a colloquy at the Congregation for the Doctrine of the Faith, meeting for about two hours with its prefect, Cardinal Joseph Ratzinger, over his 1981 book 'Church: Charism and Power'. Brazilian cardinals Aloísio Lorscheider and Paulo Evaristo Arns attended in support; a Notification and a period of imposed silence followed in 1985.",
+      "text": "Leonardo Boff was received at the Congregation for the Doctrine of the Faith by its prefect, Cardinal Joseph Ratzinger, for a conversation about his 1981 book 'Church: Charism and Power'. Accounts of the meeting differ. The CDF's 1985 Notification says that Cardinals Aloísio Lorscheider and Paulo Evaristo Arns, who were in Rome for the occasion, were received by the prefect 'at the end of the talk' and 'in another place'. A biographical entry on Encyclopedia.com says that Lorscheider accompanied Boff 'in his defense' and that the closed-door meeting lasted four hours. The Notification and a period of imposed silence followed in 1985.",
       "sources": [
-        "america-boff",
-        "notif-boff"
+        "notif-boff",
+        "encyclopedia-boff",
+        "america-boff"
       ]
     },
     {
@@ -467,9 +470,11 @@
       "dateVerified": true,
       "place": "Petrópolis, Brazil",
       "title": "Leonardo Boff leaves the priesthood and the Franciscans",
-      "text": "In a letter dated 28 June 1992, Boff announced he was leaving priestly ministry and the Franciscan Order after renewed conflict with Vatican doctrinal authorities, writing that he was 'leaving the priestly ministry but not the church'.",
+      "text": "In a letter dated 28 June 1992, after renewed conflict with Vatican doctrinal authorities, Boff announced that he was leaving the priesthood and the Franciscan Order. Episcopal News Service quoted the letter: 'I prefer to change course, not direction.' Sojourners reported that he was leaving the priesthood 'but not the church'.",
       "sources": [
         "ens-boff",
+        "sojourners-boff-1992",
+        "encyclopedia-boff",
         "wapo-boff"
       ]
     },
@@ -479,9 +484,10 @@
       "dateVerified": true,
       "place": "Santo Domingo, Dominican Republic",
       "title": "CELAM IV (Santo Domingo)",
-      "text": "Held under strong Roman oversight; widely read by commentators as marginalizing liberationist currents — a characterization attributed to those commentators.",
+      "text": "The conference was chaired by the Vatican secretary of state, Cardinal Angelo Sodano. According to the New Catholic Encyclopedia, a synthesis of the views of all the national bishops' conferences was not accepted by conservative leaders of the conference, and the working document was rejected on the first day. Commonweal's correspondent wrote that Rome 'had clearly kept control of the agenda and of the drafting process', and that liberation theology was 'neither affirmed nor rejected' in the final statement.",
       "sources": [
         "encyclopedia-santodomingo",
+        "commonweal-santodomingo-1992",
         "santo-domingo-doc"
       ]
     },
@@ -494,7 +500,7 @@
       "text": "Hélder Câmara died on 27 August 1999, aged 90. As Archbishop of Olinda e Recife he had been an internationally known advocate for the poor and for human rights under the dictatorship — subjected to press censorship (1968–1977) and repeatedly nominated for the Nobel Peace Prize — and is widely regarded as a pastoral precursor of the current.",
       "sources": [
         "britannica-camara",
-        "wikipedia-en"
+        "wikipedia-camara"
       ]
     },
     {
@@ -525,8 +531,8 @@
       "date": "2007-03-11",
       "dateVerified": true,
       "place": "San Salvador",
-      "title": "Archbishop bars Sobrino after the CDF Notification",
-      "text": "After the March 2007 publication of the CDF Notification, Archbishop Fernando Sáenz Lacalle told reporters that Sobrino could not teach theology in the archdiocese unless he revised his positions. Per NCR reporting, Sobrino declined to sign or adhere, calling the procedures 'not always honest or very evangelical'; the Jesuit order said it saw no grounds for internal sanctions. (Accounts attributed to the reporting.)",
+      "title": "Archbishop says Sobrino may not teach unless he revises his positions",
+      "text": "On 11 March 2007, three days before the CDF published its Notification (14 March), Archbishop Fernando Sáenz Lacalle of San Salvador told reporters that Sobrino would not be able to teach theology unless he revised his positions in light of the Vatican critique, Catholic News Service reported. The Notification itself imposed no disciplinary measures. In a December 2006 letter to the Jesuit superior general, obtained by NCR, Sobrino had said he could not accept the findings and described the Roman Curia's methods as 'not always honest or very evangelical'. A Jesuit spokesman in Rome said the order accepted the Notification and that any action would depend on Sobrino's local superior (CNS); NCR reported a Jesuit spokesperson as saying that future disciplinary action had not been ruled out.",
       "sources": [
         "cns-sobrino-baltimore",
         "ncr-sobrino-response",
@@ -549,13 +555,15 @@
     },
     {
       "year": 2007,
-      "date": "2007-09",
+      "date": "2007-10",
       "dateVerified": true,
       "place": "Brazil",
-      "title": "Clodovis Boff's REB essay: 'the poor in the place of Christ'",
-      "text": "Clodovis Boff publishes 'Teologia da Libertação e volta ao fundamento' (Revista Eclesiástica Brasileira 67/268), arguing that liberation theology 'started off on the right track but put the poor in the place of Christ', making the poor rather than Christ theology's first operative principle. He points to the 2007 Aparecida conference as a path back. (His position, attributed.)",
+      "title": "Clodovis Boff's REB essay on a 'return to the foundation'",
+      "text": "Clodovis Boff publishes 'Teologia da Libertação e volta ao fundamento' (Revista Eclesiástica Brasileira 67/268, October 2007). He argues that liberation theology as actually practised had inverted its first principle: 'It is no longer God, but the poor, that is the first operative principle of theology.' He presents the final document of the 2007 Aparecida conference as a 'limpid demonstration' of how to join faith and liberating action. (His position, attributed.)",
       "sources": [
         "reb-clodovis-2007",
+        "chiesa-clodovis-2007",
+        "pucrio-boff-debate-2022",
         "acton-boff-civil-war-2008"
       ]
     },
@@ -570,7 +578,7 @@
         "periodistadigital-assmann",
         "oexplorador-assmann",
         "ihu-cecchin",
-        "wikipedia-en"
+        "wikipedia-pt-assmann"
       ]
     },
     {
@@ -581,20 +589,22 @@
       "title": "Death of Alfonso López Trujillo",
       "text": "Cardinal Alfonso López Trujillo — CELAM secretary-general (from 1972) and president (from 1979), later president of the Pontifical Council for the Family — died in Rome on 19 April 2008; his funeral Mass was celebrated by Benedict XVI in St Peter's Basilica on 23 April.",
       "sources": [
-        "aciprensa-lopez-trujillo",
-        "vatican-lopeztrujillo-funeral"
+        "vatican-lopeztrujillo-funeral",
+        "wikipedia-lopez-trujillo"
       ]
     },
     {
       "year": 2008,
-      "date": "2008-07",
+      "date": "2008-05-27",
       "dateVerified": true,
       "place": "Brazil",
       "title": "Leonardo Boff's public reply to his brother",
-      "text": "Leonardo Boff answers in REB, calling his brother's text a cause of 'perplexity and disturbance', warning it would be used to finish off liberation theology, and holding that 'to encounter the poor is to encounter Christ'. The exchange is the well-documented fraternal dispute over the current's method; both positions are attributed to their authors.",
+      "text": "Leonardo Boff answers with 'Pelos pobres, contra a estreiteza do método', published on 27 May 2008 on the website of the Instituto Humanitas Unisinos and also in REB. He writes that his brother's text 'causes perplexity and disturbance', suspects that its criticisms could give church authorities the weapons to condemn liberation theology again, and holds that 'whoever encounters the poor infallibly encounters Christ'. Both positions are attributed to their authors.",
       "sources": [
-        "acton-boff-civil-war-2008",
-        "reb-clodovis-2007"
+        "chiesa-leonardo-2008",
+        "chiesa-boff-brothers-2008",
+        "pucrio-boff-debate-2022",
+        "acton-boff-civil-war-2008"
       ]
     },
     {
@@ -605,7 +615,7 @@
       "title": "Election of Pope Francis",
       "text": "Jorge Bergoglio becomes the first Latin American pope.",
       "sources": [
-        "wikipedia-en"
+        "vatican-francis-bio"
       ]
     },
     {
@@ -766,18 +776,18 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "Election of Leo XIV",
-      "text": "After the death of Francis (21 April 2025), Robert Prevost — for decades a bishop and missionary in Peru — is elected; liberation theologians' expressions of hope, and debate about his stance, are attributed to the sources reporting them.",
+      "text": "After the death of Francis (21 April 2025), Robert Prevost — for decades a missionary, who served in the Peruvian diocese of Chiclayo from 2014 to 2023 and was its bishop — is elected; liberation theologians' expressions of hope, and debate about his stance, are attributed to the sources reporting them.",
       "sources": [
         "ncr-leo"
       ]
     },
     {
       "year": 2025,
-      "date": "2025-07",
+      "date": "2025-06-13",
       "dateVerified": true,
       "place": "Brazil",
       "title": "Clodovis Boff's open letter to CELAM",
-      "text": "The former liberation-theology systematizer, long an internal critic, publicly criticizes what he calls an 'excess' of social emphasis by the Latin American bishops, sparking controversy.",
+      "text": "In an open letter released on 13 June 2025, Clodovis Boff — whom Crux describes as once a major leader of the movement and now a frequent critic of it — responded to the final message of CELAM's assembly in Rio de Janeiro. He accused the bishops of putting social issues ahead of the good news: 'Social, social and social. And you have been doing so for 50 years.' Crux reported that the letter spurred controversy among clergy and theologians in Brazil.",
       "sources": [
         "crux-clodovis-2025"
       ]
@@ -799,23 +809,26 @@
       "date": "2026-01-23",
       "dateVerified": true,
       "place": "Colombia",
-      "title": "Camilo Torres's remains identified",
-      "text": "The ELN reports finding and hands over the remains of the guerrilla priest, identified some 60 years after his 1966 death.",
+      "title": "ELN announces that Camilo Torres's remains have been found",
+      "text": "The ELN announces that the remains of the guerrilla priest, killed in 1966, have been found. The same day Colombia's state unit for the search of missing persons (UBPD) confirms that it has been looking for Torres since 2019, at the request of the Jesuit priest Javier Giraldo. The UBPD had recovered a body in Bucaramanga in June 2024; its identification was still under study.",
       "sources": [
+        "peoples-dispatch-torres-return",
         "colombia-reports-torres"
       ]
     },
     {
       "year": 2026,
-      "date": "2026-02-18",
+      "date": "2026-02-15",
       "dateVerified": true,
       "place": "Bogotá, Colombia",
       "title": "Camilo Torres's remains handed over for reburial",
-      "text": "Sixty years after his death, and after the state missing-persons unit (UBPD) confirmed the identification by DNA, Torres's remains were handed to activist priest Javier Giraldo following a Mass at the Universidad Nacional, where President Gustavo Petro backed reburial on the campus Torres had served as chaplain.",
+      "text": "On the 60th anniversary of Torres's death, the UBPD hands the remains to the Jesuit priest Javier Giraldo, hours after a commemorative Mass at the Universidad Nacional, whose chapel is to house them. President Gustavo Petro said they would be laid to rest with honours. The identification was reported in stages: Colombia Reports noted at the handover that the medical examiner had not yet confirmed it; the UBPD announced it on 16 February; and on 24 February the director of the forensic institute (Medicina Legal) said that DNA analysis confirmed it, calling the earlier handover 'risky'.",
       "sources": [
+        "colombia-reports-torres",
         "peoples-dispatch-torres-return",
-        "ap-torres-remains",
-        "colombia-reports-torres"
+        "vanguardia-torres-2026",
+        "eluniversal-torres-2026",
+        "ap-torres-remains"
       ]
     },
     {
@@ -835,7 +848,7 @@
       "dateVerified": false,
       "place": "São Paulo, Brazil",
       "title": "Frei Betto imprisoned under the military dictatorship",
-      "text": "The Dominican friar Frei Betto (Carlos Alberto Libânio Christo) was arrested and held from 1969 to 1973 for aiding opponents of Brazil's military regime, passing through several prisons; the experience shaped his 'Cartas da Prisão' and later 'Batismo de Sangue'.",
+      "text": "The Dominican friar Frei Betto (Carlos Alberto Libânio Christo) was arrested and held from 1969 to 1973, passing through several prisons. A profile by PUC-SP's NEAMP research centre says that during the dictatorship he supported the armed group ALN, led by Carlos Marighella; Wikipedia says he was imprisoned for smuggling people out of the country. The experience shaped his 'Cartas da Prisão' and later 'Batismo de Sangue'.",
       "sources": [
         "neamp-betto",
         "wikipedia-betto"
@@ -889,10 +902,10 @@
     {
       "year": 2015,
       "date": "2015",
-      "dateVerified": false,
+      "dateVerified": true,
       "place": "Recife, Brazil / Vatican",
       "title": "Hélder Câmara's canonization cause opened",
-      "text": "The Archdiocese of Olinda and Recife opened Câmara's cause and, with the Holy See's assent, he received the title 'Servant of God' — the first formal step toward a possible beatification.",
+      "text": "The Archdiocese of Olinda and Recife opened Câmara's cause and, with the Holy See's assent, he received the title 'Servant of God' — the first formal step toward a possible beatification. Brasil de Fato dates the official opening to February 2015; Canção Nova reported in April that the Holy See's authorization had just arrived and that the tribunal's first session was set for 3 May.",
       "sources": [
         "camara-servo-de-deus",
         "brasildefato-camara-cause"
@@ -930,7 +943,7 @@
       "dates": "b. 1944",
       "country": "Brazil",
       "sources": [
-        "wikipedia-en",
+        "wikipedia-clodovis-boff",
         "reb-clodovis-2007",
         "crux-clodovis-2025"
       ]
@@ -979,7 +992,7 @@
         "ihu-cecchin",
         "oexplorador-assmann",
         "periodistadigital-assmann",
-        "wikipedia-en"
+        "wikipedia-pt-assmann"
       ]
     },
     {
@@ -1024,7 +1037,6 @@
       "country": "Colombia",
       "sources": [
         "wikipedia-torres",
-        "wikipedia-en",
         "banrepcultural-torres",
         "latinamericanpost-gutierrez"
       ]
@@ -1035,7 +1047,7 @@
       "dates": "1909–1999",
       "country": "Brazil",
       "sources": [
-        "wikipedia-en",
+        "wikipedia-camara",
         "britannica-camara",
         "ihu-camara-integralista"
       ]
@@ -1060,7 +1072,7 @@
       "sources": [
         "cnbb-casaldaliga-obit",
         "vatican-news-casaldaliga-obit",
-        "wikipedia-en"
+        "wikipedia-casaldaliga"
       ]
     },
     {
@@ -1070,7 +1082,7 @@
       "country": "Vatican",
       "sources": [
         "jp2-puebla-address",
-        "wikipedia-en"
+        "jp2-letter-brazil-1986"
       ]
     },
     {
@@ -1086,13 +1098,14 @@
     },
     {
       "name": "Alfonso López Trujillo",
-      "role": "Colombian cardinal (1935–2008). Elected CELAM secretary-general at Sucre, Bolivia, on 22 November 1972 and CELAM president from 1979; widely described as the leading intra-Latin-American institutional opponent of liberation theology. Later president of the Pontifical Council for the Family; died in Rome, 19 April 2008.",
+      "role": "Colombian cardinal (1935–2008). Elected CELAM secretary-general at Sucre, Bolivia, on 21 November 1972 and CELAM president from 1979; widely described as the leading intra-Latin-American institutional opponent of liberation theology. Later president of the Pontifical Council for the Family; died in Rome, 19 April 2008.",
       "dates": "1935–2008",
       "country": "Colombia",
       "sources": [
-        "aciprensa-lopez-trujillo",
+        "celam-boletin-sucre-1972",
         "vatican-lopeztrujillo-funeral",
-        "wikipedia-en"
+        "wikipedia-latam",
+        "wikipedia-lopez-trujillo"
       ]
     },
     {
@@ -1108,7 +1121,7 @@
     },
     {
       "name": "Leo XIV (Robert Prevost)",
-      "role": "Pope from May 2025; spent decades as a missionary and bishop in Peru. Liberation theologians' expressions of hope about his pontificate, and his 'Dilexi te' (2025), are reported with debate about their significance.",
+      "role": "Pope from May 2025; spent decades as a missionary and served in the Peruvian diocese of Chiclayo from 2014 to 2023, as its bishop. Liberation theologians' expressions of hope about his pontificate, and his 'Dilexi te' (2025), are reported with debate about their significance.",
       "dates": "b. 1955",
       "country": "USA / Peru / Vatican",
       "sources": [
@@ -1142,10 +1155,11 @@
       "name": "Cristianos por el Socialismo (Christians for Socialism)",
       "founded": "1971",
       "place": "Chile",
-      "relation": "Movement begun by Chilean priests supporting socialism (April 1971), with its first Latin American Encounter in Santiago in April 1972; banned for clergy by the Chilean bishops after the 1973 coup.",
+      "relation": "Movement begun by Chilean priests supporting socialism (April 1971), with its first Latin American Encounter in Santiago in April 1972. The Chilean bishops decided in April 1973 to bar priests and religious from it; their declaration was published on 16 October 1973, after the coup.",
       "sources": [
         "larr-cfs",
-        "wikipedia-cfs"
+        "wikipedia-cfs",
+        "siwo-conferencia-episcopal-chile"
       ]
     },
     {
@@ -1235,10 +1249,11 @@
         "code": "CL",
         "name": "Chile",
         "tier": "core",
-        "note": "Christians for Socialism (1971–72) and its banning after the 1973 coup.",
+        "note": "Christians for Socialism (1971–73), barred to clergy by the bishops in a decision of April 1973, published in October 1973 after the coup.",
         "sources": [
           "larr-cfs",
-          "wikipedia-cfs"
+          "wikipedia-cfs",
+          "siwo-conferencia-episcopal-chile"
         ]
       },
       {
@@ -1264,9 +1279,10 @@
         "code": "DO",
         "name": "Dominican Republic",
         "tier": "presence",
-        "note": "Host of Santo Domingo 1992 (CELAM IV), widely read by commentators as marginalizing liberationist currents.",
+        "note": "Host of Santo Domingo 1992 (CELAM IV), whose final statement, Commonweal reported, neither affirmed nor rejected liberation theology.",
         "sources": [
-          "encyclopedia-santodomingo"
+          "encyclopedia-santodomingo",
+          "commonweal-santodomingo-1992"
         ]
       },
       {
@@ -1283,9 +1299,9 @@
         "code": "BO",
         "name": "Bolivia",
         "tier": "presence",
-        "note": "Reported site of the 1972 CELAM assembly that elected López Trujillo secretary-general (venue to verify).",
+        "note": "Host of the November 1972 CELAM assembly in Sucre that elected López Trujillo secretary-general.",
         "sources": [
-          "wikipedia-en"
+          "celam-boletin-sucre-1972"
         ]
       }
     ]
@@ -1303,7 +1319,7 @@
       },
       {
         "title": "1984 ≠ blanket condemnation",
-        "text": "Libertatis Nuntius (1984) criticizes 'certain aspects' — specifically the uncritical borrowing of Marxist analysis — and explicitly does not condemn liberation from poverty as a theme; Libertatis Conscientia (1986) develops a positive theology of liberation. Gutiérrez himself maintained that 'the Vatican never condemned the theology of liberation' — cited as his claim.",
+        "text": "Libertatis Nuntius (1984) addresses 'certain aspects' of the theology of liberation, above all the uncritical borrowing of Marxist analysis. Of the current it describes, it says that it 'seriously departs from the faith of the Church and, in fact, actually constitutes a practical negation' (VI, 9). Its introduction also says that the warning 'should in no way be interpreted as a disavowal of all those who want to respond generously and with an authentic evangelical spirit to the \"preferential option for the poor\"'. Libertatis Conscientia (1986) develops a positive theology of liberation. Gutiérrez himself maintained that 'the Vatican never condemned the theology of liberation' — cited as his claim.",
         "sources": [
           "libertatis-nuntius",
           "libertatis-conscientia",
@@ -1847,9 +1863,9 @@
     },
     {
       "id": "perspectivas-alves-joy",
-      "title": "A Theology of Human Joy: the Liberating-Poetic-Ludic Theology of Rubem Alves",
-      "url": "https://perspectivasonline.com.br/",
-      "publisher": "Perspectivas Online",
+      "title": "A Theology of Human Joy: The Liberating-Poetic-Ludic Theology of Rubem Alves (Leopoldo Cervantes-Ortiz)",
+      "url": "https://perspectivasonline.com/downloads/a-theology-of-human-joy-the-liberating-poetic-ludic-theology-of-rubem-alves-3/",
+      "publisher": "Perspectivas (Hispanic Theological Initiative), Spring 2016",
       "type": "academic"
     },
     {
@@ -2049,13 +2065,6 @@
       "type": "academic"
     },
     {
-      "id": "aciprensa-lopez-trujillo",
-      "title": "Cardenal Alfonso López Trujillo — Biografía",
-      "url": "https://www.aciprensa.com/cardenales/biografias/lopez-trujillo",
-      "publisher": "ACI Prensa",
-      "type": "news"
-    },
-    {
       "id": "siwo-conferencia-episcopal-chile",
       "title": "Declaraciones de la Conferencia Episcopal de Chile durante el gobierno de Salvador Allende: tensiones con Cristianos por el Socialismo",
       "url": "https://www.revistas.una.ac.cr/index.php/siwo/article/download/19901/30689/91703?inline=1",
@@ -2180,6 +2189,118 @@
       "url": "https://www.cptnacional.org.br/publicacoes/noticias/geral/5830-carta-pastoral-nos-50-anos-da-primeira-carta-pastoral-de-pedro-casaldaliga-uma-igreja-da-amazonia-em-conflito-com-o-latifundio-e-a-marginalizacao-social",
       "publisher": "Comissão Pastoral da Terra (CPT)",
       "type": "official"
+    },
+    {
+      "id": "celam-boletin-sucre-1972",
+      "title": "Boletín CELAM, November–December 1972: XIV Assembly, Sucre (elections)",
+      "url": "https://revistas.celam.org/index.php/boletin/article/download/1971/1868/4159",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "chiesa-clodovis-2007",
+      "title": "Teologia da Libertação e volta ao fundamento — full text (Clodovis Boff)",
+      "url": "https://chiesa.espresso.repubblica.it/articolo/205710.html",
+      "publisher": "www.chiesa (L'Espresso)",
+      "type": "academic"
+    },
+    {
+      "id": "chiesa-leonardo-2008",
+      "title": "Pelos pobres, contra a estreiteza do método — full text (Leonardo Boff)",
+      "url": "https://chiesa.espresso.repubblica.it/articolo/205711.html",
+      "publisher": "www.chiesa (L'Espresso)",
+      "type": "academic"
+    },
+    {
+      "id": "chiesa-boff-brothers-2008",
+      "title": "Clodovis and Leonardo Boff, Separated Brethren (Sandro Magister, 14 July 2008)",
+      "url": "https://chiesa.espresso.repubblica.it/articolo/205773bdc4.html?eng=y",
+      "publisher": "www.chiesa (L'Espresso)",
+      "type": "analysis"
+    },
+    {
+      "id": "pucrio-boff-debate-2022",
+      "title": "Sobre a disputa acerca do método da Teologia da Libertação: debate com Clodovis Boff (Pedro Igor Leite)",
+      "url": "https://periodicos.puc-rio.br/pesquisasemteologia/article/download/1525/968/6567",
+      "publisher": "Pesquisas em Teologia (PUC-Rio), 5/9, 2022",
+      "type": "academic"
+    },
+    {
+      "id": "vanguardia-torres-2026",
+      "title": "Seis décadas después: identifican y entregan los restos de Camilo Torres Restrepo",
+      "url": "https://www.vanguardia.com/colombia/2026/02/16/seis-decadas-despues-identifican-y-entregan-los-restos-de-camilo-torres-restrepo/",
+      "publisher": "Vanguardia",
+      "type": "news"
+    },
+    {
+      "id": "eluniversal-torres-2026",
+      "title": "Restos de Camilo Torres: 99 % de coincidencia genética, asegura Medicina Legal",
+      "url": "https://www.eluniversal.com.co/colombia/2026/02/24/restos-de-camilo-torres-99-de-coincidencia-genetica-asegura-medicina-legal/",
+      "publisher": "El Universal (Cartagena)",
+      "type": "news"
+    },
+    {
+      "id": "sojourners-boff-1992",
+      "title": "Leonardo Boff Resigns Priesthood",
+      "url": "https://sojo.net/magazine/october-1992/leonardo-boff-resigns-priesthood",
+      "publisher": "Sojourners",
+      "type": "news"
+    },
+    {
+      "id": "commonweal-santodomingo-1992",
+      "title": "CELAM and the Vatican (Peter Steinfels)",
+      "url": "https://www.commonwealmagazine.org/celam-and-vatican",
+      "publisher": "Commonweal",
+      "type": "news"
+    },
+    {
+      "id": "john23-opening-1962",
+      "title": "Allocution at the solemn opening of the Council, 11 October 1962 (John XXIII)",
+      "url": "https://www.vatican.va/content/john-xxiii/la/speeches/1962/documents/hf_j-xxiii_spe_19621011_opening-council.html",
+      "publisher": "Holy See",
+      "type": "official"
+    },
+    {
+      "id": "vatican-francis-bio",
+      "title": "Biography of the Holy Father Francis",
+      "url": "https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html",
+      "publisher": "Holy See",
+      "type": "official"
+    },
+    {
+      "id": "wikipedia-lopez-trujillo",
+      "title": "Alfonso López Trujillo",
+      "url": "https://en.wikipedia.org/wiki/Alfonso_L%C3%B3pez_Trujillo",
+      "publisher": "Wikipedia (EN)",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "wikipedia-camara",
+      "title": "Hélder Câmara",
+      "url": "https://en.wikipedia.org/wiki/H%C3%A9lder_C%C3%A2mara",
+      "publisher": "Wikipedia (EN)",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "wikipedia-casaldaliga",
+      "title": "Pedro Casaldáliga",
+      "url": "https://en.wikipedia.org/wiki/Pedro_Casald%C3%A1liga",
+      "publisher": "Wikipedia (EN)",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "wikipedia-clodovis-boff",
+      "title": "Clodovis Boff",
+      "url": "https://en.wikipedia.org/wiki/Clodovis_Boff",
+      "publisher": "Wikipedia (EN)",
+      "type": "encyclopedia"
+    },
+    {
+      "id": "wikipedia-pt-assmann",
+      "title": "Hugo Assmann",
+      "url": "https://pt.wikipedia.org/wiki/Hugo_Assmann",
+      "publisher": "Wikipedia (PT)",
+      "type": "encyclopedia"
     }
   ]
 }
