@@ -3,7 +3,7 @@
   "customized": {
     "renderFigureCard": {
       "reason": "the card links to its name-derived figure page",
-      "base": "9b95d2cecd4a"
+      "base": "7630c41c473d"
     },
     "main": {
       "reason": "writes the per-figure pages, the legacy root redirect stubs and their sitemap routes",
