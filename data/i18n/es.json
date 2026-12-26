@@ -3,7 +3,7 @@
     "targetLang": "es",
     "generatedBy": "LLM translation (Claude); English is authoritative (core#9). Attribution hedges preserved throughout; quotations (Medellín language, CDF instructions, papal letters) are translations of the English rendering, NOT restorations of the original documents' wording — consult the cited sources for originals. Glossary [[markers]] keep their ids; only visible labels are translated.",
     "keying": "exact English source string from data/chronology.json",
-    "coverage": "268/268"
+    "coverage": "271/271"
   },
   "strings": {
     "1955": "1955",
@@ -273,6 +273,9 @@
     "not yet documented here": "aún no documentado aquí",
     "Óscar Arnulfo Romero (1917–1980), Archbishop of San Salvador from 1977, the era's most prominent Salvadoran church voice against state repression before his assassination while saying Mass on 24 March 1980. Canonized in 2018 as a martyr killed in odium fidei, not as a liberation theologian; his own relationship to the current is debated among biographers.": "Óscar Arnulfo Romero (1917–1980), arzobispo de San Salvador desde 1977, la voz eclesial salvadoreña más prominente de la época contra la represión estatal antes de su asesinato mientras celebraba misa, el 24 de marzo de 1980. Canonizado en 2018 como mártir asesinado in odium fidei, no como teólogo de la liberación; su propia relación con la corriente es debatida entre sus biógrafos.",
     "Óscar Romero (assassinated 1980, canonized 2018), the UCA Jesuits — Ellacuría, Sobrino — and the 1989 massacre.": "Óscar Romero (asesinado en 1980, canonizado en 2018), los jesuitas de la UCA — Ellacuría, Sobrino — y la masacre de 1989.",
-    "Óscar Romero is declared a martyr (February 2015) and beatified.": "Óscar Romero es declarado mártir (febrero de 2015) y beatificado."
+    "Óscar Romero is declared a martyr (February 2015) and beatified.": "Óscar Romero es declarado mártir (febrero de 2015) y beatificado.",
+    "b. 1938": "n. 1938",
+    "b. 1944": "n. 1944",
+    "b. 1955": "n. 1955"
   }
 }

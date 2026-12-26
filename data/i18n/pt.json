@@ -3,7 +3,7 @@
     "targetLang": "pt",
     "generatedBy": "LLM translation (Claude); English is authoritative (core#9). Attribution hedges preserved throughout. NOTE for pt readers especially: quotations (Medellín language, CDF instructions, papal letters, the Boff exchange) are translations of the ENGLISH rendering, NOT restorations of the original documents' wording — several originals are Portuguese or Spanish; consult the cited sources. Glossary [[markers]] keep their ids; only visible labels are translated.",
     "keying": "exact English source string from data/chronology.json",
-    "coverage": "268/268"
+    "coverage": "271/271"
   },
   "strings": {
     "1955": "1955",
@@ -273,6 +273,9 @@
     "not yet documented here": "ainda não documentado aqui",
     "Óscar Arnulfo Romero (1917–1980), Archbishop of San Salvador from 1977, the era's most prominent Salvadoran church voice against state repression before his assassination while saying Mass on 24 March 1980. Canonized in 2018 as a martyr killed in odium fidei, not as a liberation theologian; his own relationship to the current is debated among biographers.": "Óscar Arnulfo Romero (1917–1980), arcebispo de San Salvador desde 1977, a voz eclesial salvadorenha mais proeminente da época contra a repressão estatal antes de seu assassinato enquanto celebrava missa, em 24 de março de 1980. Canonizado em 2018 como mártir morto in odium fidei, não como teólogo da libertação; sua própria relação com a corrente é debatida entre os biógrafos.",
     "Óscar Romero (assassinated 1980, canonized 2018), the UCA Jesuits — Ellacuría, Sobrino — and the 1989 massacre.": "Óscar Romero (assassinado em 1980, canonizado em 2018), os jesuítas da UCA — Ellacuría, Sobrino — e o massacre de 1989.",
-    "Óscar Romero is declared a martyr (February 2015) and beatified.": "Óscar Romero é declarado mártir (fevereiro de 2015) e beatificado."
+    "Óscar Romero is declared a martyr (February 2015) and beatified.": "Óscar Romero é declarado mártir (fevereiro de 2015) e beatificado.",
+    "b. 1938": "n. 1938",
+    "b. 1944": "n. 1944",
+    "b. 1955": "n. 1955"
   }
 }

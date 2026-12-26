@@ -62,6 +62,7 @@
   ],
   "events": [
     {
+      "id": "celam-founded",
       "year": 1955,
       "date": "1955-11-02",
       "dateVerified": true,
@@ -73,6 +74,7 @@
       ]
     },
     {
+      "id": "isal-founded",
       "year": 1961,
       "date": "1961-07",
       "dateVerified": true,
@@ -85,6 +87,7 @@
       ]
     },
     {
+      "id": "second-vatican-council-opens",
       "year": 1962,
       "date": "1962-10-11",
       "dateVerified": true,
@@ -97,6 +100,7 @@
       ]
     },
     {
+      "id": "camilo-torres-laicized-leads-the-frente-unido",
       "year": 1965,
       "date": "1965-06-27",
       "dateVerified": false,
@@ -110,6 +114,7 @@
       ]
     },
     {
+      "id": "pact-of-the-catacombs",
       "year": 1965,
       "date": "1965-11-16",
       "dateVerified": true,
@@ -122,6 +127,7 @@
       ]
     },
     {
+      "id": "death-of-camilo-torres",
       "year": 1966,
       "date": "1966-02-15",
       "dateVerified": true,
@@ -133,6 +139,7 @@
       ]
     },
     {
+      "id": "populorum-progressio",
       "year": 1967,
       "date": "1967-03-26",
       "dateVerified": true,
@@ -144,6 +151,7 @@
       ]
     },
     {
+      "id": "gutierrezs-chimbote-lecture",
       "year": 1968,
       "date": "1968-07-21/25",
       "dateVerified": true,
@@ -156,6 +164,7 @@
       ]
     },
     {
+      "id": "celam-ii-medellin",
       "year": 1968,
       "date": "1968-08-24/09-06",
       "dateVerified": true,
@@ -169,6 +178,7 @@
       ]
     },
     {
+      "id": "rubem-alves-a-theology-of-human-hope",
       "year": 1969,
       "date": "1969",
       "dateVerified": true,
@@ -182,6 +192,7 @@
       ]
     },
     {
+      "id": "gutierrez-publishes-teologia-de-la-liberacion",
       "year": 1971,
       "date": "1971",
       "dateVerified": true,
@@ -195,6 +206,7 @@
       ]
     },
     {
+      "id": "casaldaliga-becomes-bishop",
       "year": 1971,
       "date": "1971-10-23",
       "dateVerified": true,
@@ -209,6 +221,7 @@
       ]
     },
     {
+      "id": "christians-for-socialism-encounter",
       "year": 1972,
       "date": "1972-04-23/30",
       "dateVerified": true,
@@ -221,6 +234,7 @@
       ]
     },
     {
+      "id": "lopez-trujillo-elected-celam-secretary-general",
       "year": 1972,
       "date": "1972-11-21",
       "dateVerified": true,
@@ -234,6 +248,7 @@
       ]
     },
     {
+      "id": "assmanns-teologia-desde-la-praxis",
       "year": 1973,
       "date": "1973",
       "dateVerified": true,
@@ -247,6 +262,7 @@
       ]
     },
     {
+      "id": "chilean-bishops-ban-christians-for-socialism",
       "year": 1973,
       "date": "1973-10-16",
       "dateVerified": true,
@@ -259,6 +275,7 @@
       ]
     },
     {
+      "id": "first-interecclesial-meeting-of-the-cebs",
       "year": 1975,
       "date": "1975-01-06/08",
       "dateVerified": true,
@@ -271,6 +288,7 @@
       ]
     },
     {
+      "id": "murder-of-rutilio-grande",
       "year": 1977,
       "date": "1977-03-12",
       "dateVerified": true,
@@ -285,6 +303,7 @@
       ]
     },
     {
+      "id": "somozas-national-guard-destroys-the-solentiname",
       "year": 1977,
       "date": "1977-10",
       "dateVerified": true,
@@ -298,6 +317,7 @@
       ]
     },
     {
+      "id": "celam-iii-puebla",
       "year": 1979,
       "date": "1979-01-27/02-13",
       "dateVerified": true,
@@ -310,6 +330,7 @@
       ]
     },
     {
+      "id": "assassination-of-oscar-romero",
       "year": 1980,
       "date": "1980-03-24",
       "dateVerified": true,
@@ -324,6 +345,7 @@
       ]
     },
     {
+      "id": "boff-publishes-igreja-carisma-e-poder",
       "year": 1981,
       "date": "1981",
       "dateVerified": false,
@@ -336,6 +358,7 @@
       ]
     },
     {
+      "id": "john-paul-ii-reprimands-ernesto-cardenal",
       "year": 1983,
       "date": "1983-03-04",
       "dateVerified": true,
@@ -348,6 +371,7 @@
       ]
     },
     {
+      "id": "cardenal-suspended-a-divinis",
       "year": 1984,
       "date": "1984-02-04",
       "dateVerified": true,
@@ -359,6 +383,7 @@
       ]
     },
     {
+      "id": "cdf-instruction-libertatis-nuntius",
       "year": 1984,
       "date": "1984-08-06",
       "dateVerified": true,
@@ -370,6 +395,7 @@
       ]
     },
     {
+      "id": "boffs-colloquy-with-the-cdf-over-church",
       "year": 1984,
       "date": "1984-09-07",
       "dateVerified": true,
@@ -383,6 +409,7 @@
       ]
     },
     {
+      "id": "segundos-theology-and-the-church-answers",
       "year": 1985,
       "date": "1985",
       "dateVerified": false,
@@ -396,6 +423,7 @@
       ]
     },
     {
+      "id": "notification-on-leonardo-boff",
       "year": 1985,
       "date": "1985-03-11",
       "dateVerified": true,
@@ -408,6 +436,7 @@
       ]
     },
     {
+      "id": "fidel-e-a-religiao-fidel-and-religion",
       "year": 1985,
       "date": "1985-05",
       "dateVerified": false,
@@ -420,6 +449,7 @@
       ]
     },
     {
+      "id": "cdf-instruction-libertatis-conscientia",
       "year": 1986,
       "date": "1986-03-22",
       "dateVerified": true,
@@ -431,6 +461,7 @@
       ]
     },
     {
+      "id": "john-paul-iis-letter-to-the-brazilian-bishops",
       "year": 1986,
       "date": "1986-04-09",
       "dateVerified": true,
@@ -442,6 +473,7 @@
       ]
     },
     {
+      "id": "boff-brothers-publish-the-liberation-theology",
       "year": 1986,
       "date": "1986",
       "dateVerified": false,
@@ -453,6 +485,7 @@
       ]
     },
     {
+      "id": "uca-massacre",
       "year": 1989,
       "date": "1989-11-16",
       "dateVerified": true,
@@ -465,6 +498,7 @@
       ]
     },
     {
+      "id": "leonardo-boff-leaves-the-priesthood",
       "year": 1992,
       "date": "1992-06-28",
       "dateVerified": true,
@@ -479,6 +513,7 @@
       ]
     },
     {
+      "id": "celam-iv-santo-domingo",
       "year": 1992,
       "date": "1992-10-12/28",
       "dateVerified": true,
@@ -492,6 +527,7 @@
       ]
     },
     {
+      "id": "death-of-helder-camara",
       "year": 1999,
       "date": "1999-08-27",
       "dateVerified": true,
@@ -504,6 +540,7 @@
       ]
     },
     {
+      "id": "gutierrez-enters-the-dominican-order",
       "year": 2001,
       "date": "2001",
       "dateVerified": true,
@@ -516,6 +553,7 @@
       ]
     },
     {
+      "id": "notification-on-jon-sobrino",
       "year": 2007,
       "date": "2006-11-26",
       "dateVerified": true,
@@ -527,6 +565,7 @@
       ]
     },
     {
+      "id": "archbishop-on-sobrinos-teaching",
       "year": 2007,
       "date": "2007-03-11",
       "dateVerified": true,
@@ -540,6 +579,7 @@
       ]
     },
     {
+      "id": "celam-v-aparecida",
       "year": 2007,
       "date": "2007-05-13/31",
       "dateVerified": true,
@@ -554,6 +594,7 @@
       ]
     },
     {
+      "id": "clodovis-boffs-reb-essay-on-a-return",
       "year": 2007,
       "date": "2007-10",
       "dateVerified": true,
@@ -568,6 +609,7 @@
       ]
     },
     {
+      "id": "death-of-hugo-assmann",
       "year": 2008,
       "date": "2008-02-22",
       "dateVerified": true,
@@ -582,6 +624,7 @@
       ]
     },
     {
+      "id": "death-of-alfonso-lopez-trujillo",
       "year": 2008,
       "date": "2008-04-19",
       "dateVerified": true,
@@ -594,6 +637,7 @@
       ]
     },
     {
+      "id": "leonardo-boffs-public-reply-to-his-brother",
       "year": 2008,
       "date": "2008-05-27",
       "dateVerified": true,
@@ -608,6 +652,7 @@
       ]
     },
     {
+      "id": "election-of-pope-francis",
       "year": 2013,
       "date": "2013-03-13",
       "dateVerified": true,
@@ -619,6 +664,7 @@
       ]
     },
     {
+      "id": "francis-receives-gutierrez",
       "year": 2013,
       "date": "2013-09",
       "dateVerified": true,
@@ -630,6 +676,7 @@
       ]
     },
     {
+      "id": "death-of-rubem-alves",
       "year": 2014,
       "date": "2014-07-19",
       "dateVerified": true,
@@ -643,6 +690,7 @@
       ]
     },
     {
+      "id": "on-the-side-of-the-poor",
       "year": 2015,
       "date": "2015",
       "dateVerified": true,
@@ -655,6 +703,7 @@
       ]
     },
     {
+      "id": "romero-recognized-as-a-martyr",
       "year": 2015,
       "date": "2015-02-03",
       "dateVerified": true,
@@ -667,6 +716,7 @@
       ]
     },
     {
+      "id": "romero-beatified",
       "year": 2015,
       "date": "2015-05-23",
       "dateVerified": true,
@@ -678,6 +728,7 @@
       ]
     },
     {
+      "id": "franciss-letter-for-gutierrezs-90th-birthday",
       "year": 2018,
       "date": "2018-05-28",
       "dateVerified": true,
@@ -690,6 +741,7 @@
       ]
     },
     {
+      "id": "romero-canonized",
       "year": 2018,
       "date": "2018-10-14",
       "dateVerified": true,
@@ -701,6 +753,7 @@
       ]
     },
     {
+      "id": "cardenals-suspension-lifted",
       "year": 2019,
       "date": "2019-02",
       "dateVerified": true,
@@ -712,6 +765,7 @@
       ]
     },
     {
+      "id": "death-of-ernesto-cardenal",
       "year": 2020,
       "date": "2020-03-01",
       "dateVerified": true,
@@ -723,6 +777,7 @@
       ]
     },
     {
+      "id": "death-of-pedro-casaldaliga",
       "year": 2020,
       "date": "2020-08-08",
       "dateVerified": true,
@@ -736,6 +791,7 @@
       ]
     },
     {
+      "id": "spanish-court-convicts-ex-colonel-montano",
       "year": 2020,
       "date": "2020-09-11",
       "dateVerified": true,
@@ -748,6 +804,7 @@
       ]
     },
     {
+      "id": "first-ecclesial-assembly-of-latin-america",
       "year": 2021,
       "date": "2021-11-21/28",
       "dateVerified": true,
@@ -759,6 +816,7 @@
       ]
     },
     {
+      "id": "death-of-gustavo-gutierrez",
       "year": 2024,
       "date": "2024-10-22",
       "dateVerified": true,
@@ -771,6 +829,7 @@
       ]
     },
     {
+      "id": "election-of-leo-xiv",
       "year": 2025,
       "date": "2025-05-08",
       "dateVerified": true,
@@ -782,6 +841,7 @@
       ]
     },
     {
+      "id": "clodovis-boffs-open-letter-to-celam",
       "year": 2025,
       "date": "2025-06-13",
       "dateVerified": true,
@@ -793,6 +853,7 @@
       ]
     },
     {
+      "id": "leo-xivs-dilexi-te",
       "year": 2025,
       "date": "2025-10-04",
       "dateVerified": true,
@@ -805,6 +866,7 @@
       ]
     },
     {
+      "id": "eln-announces-camilo-torress-remains-found",
       "year": 2026,
       "date": "2026-01-23",
       "dateVerified": true,
@@ -817,6 +879,7 @@
       ]
     },
     {
+      "id": "camilo-torress-remains-handed-over-for-reburial",
       "year": 2026,
       "date": "2026-02-15",
       "dateVerified": true,
@@ -832,6 +895,7 @@
       ]
     },
     {
+      "id": "helder-camara-named-archbishop-of-olinda",
       "year": 1964,
       "date": "1964-03-12",
       "dateVerified": true,
@@ -843,6 +907,7 @@
       ]
     },
     {
+      "id": "frei-betto-imprisoned-under-the-military",
       "year": 1969,
       "date": "1969",
       "dateVerified": false,
@@ -855,6 +920,7 @@
       ]
     },
     {
+      "id": "segundo-publishes-la-liberacion-de-la-teologia",
       "year": 1975,
       "date": "1975",
       "dateVerified": false,
@@ -866,6 +932,7 @@
       ]
     },
     {
+      "id": "comissao-pastoral-da-terra-cpt-founded",
       "year": 1975,
       "date": "1975-06-22",
       "dateVerified": true,
@@ -877,6 +944,7 @@
       ]
     },
     {
+      "id": "assmann-and-hinkelammert-a-idolatria-do-mercado",
       "year": 1989,
       "date": "1989",
       "dateVerified": false,
@@ -888,6 +956,7 @@
       ]
     },
     {
+      "id": "frei-betto-coordinates-the-fome-zero",
       "year": 2003,
       "date": "2003",
       "dateVerified": false,
@@ -900,6 +969,7 @@
       ]
     },
     {
+      "id": "helder-camaras-canonization-cause-opened",
       "year": 2015,
       "date": "2015",
       "dateVerified": true,
@@ -914,6 +984,7 @@
   ],
   "figures": [
     {
+      "id": "gustavo-gutierrez",
       "name": "Gustavo Gutiérrez",
       "role": "Peruvian priest (b. Lima, 8 June 1928; ordained 1959), who entered the Dominican Order (Order of Preachers) in 2001 and taught at the University of Notre Dame as John Cardinal O'Hara Professor of Theology; 'father of liberation theology' and author of the movement's foundational 1971 book. Never formally condemned by the Vatican — a point he himself insisted on — and in later years publicly esteemed by Cardinal Gerhard Müller (his former student and a CDF prefect) and by Pope Francis.",
       "dates": "1928–2024",
@@ -927,6 +998,7 @@
       ]
     },
     {
+      "id": "leonardo-boff",
       "name": "Leonardo Boff",
       "role": "Leonardo Boff (b. 1938, Concórdia, Brazil) is a Brazilian theologian and former Franciscan priest, a leading figure of Latin American liberation theology. Silenced by the Congregation for the Doctrine of the Faith over 'Church: Charism and Power' (1981), he left the priesthood and Franciscan order in 1992 and later turned to eco-theology, base ecclesial communities and integral ecology.",
       "dates": "b. 1938",
@@ -938,6 +1010,7 @@
       ]
     },
     {
+      "id": "clodovis-boff",
       "name": "Clodovis Boff",
       "role": "Clodovis Boff, OSM (b. 1944, Brazil), Brazilian Servite priest and systematic theologian, a co-founder of liberation theology's method who co-wrote 'Introducing Liberation Theology' with his brother Leonardo and authored 'Theology and Praxis'. From 2007 he publicly broke with the current's method, arguing it had put the poor in the place of Christ; he has taught at PUC-Rio and PUC-Paraná.",
       "dates": "b. 1944",
@@ -949,6 +1022,7 @@
       ]
     },
     {
+      "id": "jon-sobrino",
       "name": "Jon Sobrino",
       "role": "Jon Sobrino (b. 1938, Barcelona) is a Spanish-Basque Jesuit who went to El Salvador in the late 1950s and became a leading christologist at the Universidad Centroamericana (UCA). His liberation christology reads Jesus 'from the victims'. Abroad during the 16 November 1989 UCA massacre, he survived and chronicled its martyrs and Óscar Romero; a 2006/07 CDF Notification found 'erroneous or dangerous' propositions in his work.",
       "dates": "b. 1938",
@@ -962,6 +1036,7 @@
       ]
     },
     {
+      "id": "ignacio-ellacuria",
       "name": "Ignacio Ellacuría",
       "role": "Ignacio Ellacuría (1930–1989), Basque-born Jesuit philosopher and theologian in El Salvador and a disciple of Xavier Zubiri. He developed a 'philosophy of historical reality' and the method of 'historicization'. As rector of the UCA (from 1979) he pressed for a negotiated peace; he and seven others were killed by Salvadoran soldiers on 16 November 1989.",
       "dates": "1930–1989",
@@ -974,6 +1049,7 @@
       ]
     },
     {
+      "id": "juan-luis-segundo",
       "name": "Juan Luis Segundo",
       "role": "Juan Luis Segundo (1925–1996), Uruguayan Jesuit theologian in Montevideo and a founding figure of the current. He developed the 'hermeneutic circle' method centred on ideological suspicion, holding that what liberates theology is its methodology rather than its content, and drew less on Marxist social analysis than some peers.",
       "dates": "1925–1996",
@@ -984,6 +1060,7 @@
       ]
     },
     {
+      "id": "hugo-assmann",
       "name": "Hugo Assmann",
       "role": "Hugo Assmann (1933–2008), Brazilian theologian and educator, one of the earliest and most radical methodologists of the current. Exiled during Brazil's military dictatorship, he helped found the Departamento Ecuménico de Investigaciones (DEI) in Costa Rica. He later left the priesthood, married, and turned to critiques of market 'idolatry' and to pedagogy.",
       "dates": "1933–2008",
@@ -996,6 +1073,7 @@
       ]
     },
     {
+      "id": "rubem-alves",
       "name": "Rubem Alves",
       "role": "Brazilian Presbyterian theologian whose 1968 Princeton dissertation coined the phrase 'theology of liberation', making him the current's Protestant pioneer. Persecuted by both the military dictatorship and his own church, he later drifted from systematic theology toward psychoanalysis, chronicles, children's books and a poetic 'theopoetics'.",
       "dates": "1933–2014",
@@ -1008,6 +1086,7 @@
       ]
     },
     {
+      "id": "frei-betto-carlos-alberto-libanio-christo",
       "name": "Frei Betto (Carlos Alberto Libânio Christo)",
       "role": "Brazilian Dominican friar, writer and popular educator (b. 1944, Belo Horizonte). Twice jailed under the military dictatorship (1964; c. 1969–1973), he became a leading organizer of Brazil's comunidades eclesiais de base and their interecclesial meetings. Author of 'Fidel e a Religião' (1985) and later a Fome Zero adviser (2003–04); his links to the Workers' Party and Cuba are documented in the sibling fsp project.",
       "dates": "b. 1944",
@@ -1020,6 +1099,7 @@
       ]
     },
     {
+      "id": "ernesto-cardenal",
       "name": "Ernesto Cardenal",
       "role": "Ernesto Cardenal (1925–2020), Nicaraguan poet and Catholic priest, a leading voice of the current in Central America. He founded the Solentiname contemplative-artistic community, whose Gospel dialogues became 'El Evangelio en Solentiname'. Sandinista Minister of Culture (1979–1987), suspended from ministry by John Paul II, he later broke with Daniel Ortega and had his suspension lifted by Pope Francis in 2019.",
       "dates": "1925–2020",
@@ -1031,6 +1111,7 @@
       ]
     },
     {
+      "id": "camilo-torres",
       "name": "Camilo Torres",
       "role": "Colombian priest and sociologist who co-founded Latin America's first sociology faculty at the Universidad Nacional, led the Frente Unido movement, was laicized in 1965 and joined the ELN guerrilla, dying in his first combat in 1966. A precursor symbol who predates the current, not a liberation theologian: his choice of armed struggle was rejected by its main theologians such as Gustavo Gutiérrez.",
       "dates": "1929–1966",
@@ -1042,6 +1123,7 @@
       ]
     },
     {
+      "id": "helder-camara",
       "name": "Hélder Câmara",
       "role": "Brazilian Catholic prelate, Archbishop of Olinda e Recife (1964–1985) and co-founder of the CNBB (1952). A pastoral 'bishop of the poor' and human-rights advocate under the dictatorship, he is remembered as a precursor and moral inspiration of the current's social-justice strand rather than a systematic theologian; earlier an integralist sympathizer, he later renounced that stance.",
       "dates": "1909–1999",
@@ -1053,6 +1135,7 @@
       ]
     },
     {
+      "id": "oscar-romero",
       "name": "Óscar Romero",
       "role": "Óscar Arnulfo Romero (1917–1980), Archbishop of San Salvador from 1977, the era's most prominent Salvadoran church voice against state repression before his assassination while saying Mass on 24 March 1980. Canonized in 2018 as a martyr killed in odium fidei, not as a liberation theologian; his own relationship to the current is debated among biographers.",
       "dates": "1917–1980",
@@ -1065,6 +1148,7 @@
       ]
     },
     {
+      "id": "pedro-casaldaliga",
       "name": "Pedro Casaldáliga",
       "role": "Spanish-born Claretian missionary and bishop-prelate of São Félix do Araguaia (1971–2005). A pastoral figure and poet claimed by the current rather than a systematic theologian, he championed Indigenous people and landless peasants amid violent Araguaia land conflicts, co-founded the Comissão Pastoral da Terra, and drew Vatican scrutiny for his activism.",
       "dates": "1928–2020",
@@ -1076,6 +1160,7 @@
       ]
     },
     {
+      "id": "john-paul-ii",
       "name": "John Paul II",
       "role": "Pope 1978–2005. Warned against political 're-readings' of Christ at Puebla (1979) and presided over the disciplinary era of the 1980s, while his 1986 letter to the Brazilian bishops also used affirming language — both sides cited.",
       "dates": "1920–2005",
@@ -1086,6 +1171,7 @@
       ]
     },
     {
+      "id": "joseph-ratzinger-benedict-xvi",
       "name": "Joseph Ratzinger / Benedict XVI",
       "role": "CDF prefect 1981–2005 (signed Libertatis Nuntius, the Boff Notification, and Libertatis Conscientia), pope 2005–13 (opened Aparecida 2007).",
       "dates": "1927–2022",
@@ -1097,6 +1183,7 @@
       ]
     },
     {
+      "id": "alfonso-lopez-trujillo",
       "name": "Alfonso López Trujillo",
       "role": "Colombian cardinal (1935–2008). Elected CELAM secretary-general at Sucre, Bolivia, on 21 November 1972 and CELAM president from 1979; widely described as the leading intra-Latin-American institutional opponent of liberation theology. Later president of the Pontifical Council for the Family; died in Rome, 19 April 2008.",
       "dates": "1935–2008",
@@ -1109,6 +1196,7 @@
       ]
     },
     {
+      "id": "francis-jorge-bergoglio",
       "name": "Francis (Jorge Bergoglio)",
       "role": "Pope 2013–2025. Chaired Aparecida's drafting committee (2007), received Gutiérrez (2013), canonized Romero (2018), restored Cardenal (2019); whether this amounts to a rehabilitation of liberation theology is debated — see disambiguation.",
       "dates": "1936–2025",
@@ -1120,6 +1208,7 @@
       ]
     },
     {
+      "id": "leo-xiv-robert-prevost",
       "name": "Leo XIV (Robert Prevost)",
       "role": "Pope from May 2025; spent decades as a missionary and served in the Peruvian diocese of Chiclayo from 2014 to 2023 and was its bishop. Liberation theologians' expressions of hope about his pontificate, and his 'Dilexi te' (2025), are reported with debate about their significance.",
       "dates": "b. 1955",
@@ -1362,6 +1451,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-en",
