@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://adn.celam.org/aun-ano-de-la-primera-asamblea-eclesial-de-america-latina-y-el-caribe/": {
       "archiveUrl": "https://web.archive.org/web/20260515070220/https://adn.celam.org/aun-ano-de-la-primera-asamblea-eclesial-de-america-latina-y-el-caribe/",
@@ -55,6 +55,24 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:57:19.631Z"
     },
+    "https://chiesa.espresso.repubblica.it/articolo/205710.html": {
+      "refId": "chiesa-clodovis-2007",
+      "archiveUrl": "https://web.archive.org/web/20241119234056/http://chiesa.espresso.repubblica.it/articolo/205710.html",
+      "timestamp": "20241119234056",
+      "checkedAt": "2026-12-26"
+    },
+    "https://chiesa.espresso.repubblica.it/articolo/205711.html": {
+      "refId": "chiesa-leonardo-2008",
+      "archiveUrl": "https://web.archive.org/web/20260503015107/http://chiesa.espresso.repubblica.it/articolo/205711.html",
+      "timestamp": "20260503015107",
+      "checkedAt": "2026-12-26"
+    },
+    "https://chiesa.espresso.repubblica.it/articolo/205773bdc4.html?eng=y": {
+      "refId": "chiesa-boff-brothers-2008",
+      "archiveUrl": "https://web.archive.org/web/20230601194639/http://chiesa.espresso.repubblica.it/articolo/205773bdc4.html?eng=y",
+      "timestamp": "20230601194639",
+      "checkedAt": "2026-12-26"
+    },
     "https://cja.org/what-we-do/litigation/the-jesuits-massacre-case/": {
       "archiveUrl": "https://web.archive.org/web/20260315172903/https://cja.org/what-we-do/litigation/the-jesuits-massacre-case/",
       "timestamp": "20260315172903",
@@ -103,6 +121,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:56:55.864Z"
     },
+    "https://en.wikipedia.org/wiki/Alfonso_L%C3%B3pez_Trujillo": {
+      "refId": "wikipedia-lopez-trujillo",
+      "archiveUrl": "https://web.archive.org/web/20261024150705/https://en.wikipedia.org/wiki/Alfonso_L%C3%B3pez_Trujillo",
+      "timestamp": "20261024150705",
+      "checkedAt": "2026-12-26"
+    },
     "https://en.wikipedia.org/wiki/Camilo_Torres_Restrepo": {
       "archiveUrl": "https://web.archive.org/web/20260624144324/https://en.wikipedia.org/wiki/Camilo_Torres_Restrepo",
       "timestamp": "20260624144324",
@@ -145,6 +169,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:56:44.745Z"
     },
+    "https://en.wikipedia.org/wiki/H%C3%A9lder_C%C3%A2mara": {
+      "refId": "wikipedia-camara",
+      "archiveUrl": "https://web.archive.org/web/20261126081539/https://en.wikipedia.org/wiki/H%C3%A9lder_C%C3%A2mara",
+      "timestamp": "20261126081539",
+      "checkedAt": "2026-12-26"
+    },
     "https://en.wikipedia.org/wiki/Jon_Sobrino": {
       "archiveUrl": "https://web.archive.org/web/20260503214813/https://en.wikipedia.org/wiki/Jon_Sobrino",
       "timestamp": "20260503214813",
@@ -186,6 +216,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-20T11:57:51.557Z"
+    },
+    "https://en.wikipedia.org/wiki/Pedro_Casald%C3%A1liga": {
+      "refId": "wikipedia-casaldaliga",
+      "archiveUrl": "https://web.archive.org/web/20260922230343/https://en.wikipedia.org/wiki/Pedro_Casald%C3%A1liga",
+      "timestamp": "20260922230343",
+      "checkedAt": "2026-12-26"
     },
     "https://en.wikipedia.org/wiki/Rubem_Alves": {
       "archiveUrl": "https://web.archive.org/web/20260618062801/https://en.wikipedia.org/wiki/Rubem_Alves",
@@ -316,6 +352,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-27T08:19:36.514Z"
+    },
+    "https://pt.wikipedia.org/wiki/Hugo_Assmann": {
+      "refId": "wikipedia-pt-assmann",
+      "archiveUrl": "https://web.archive.org/web/20260503214720/https://pt.wikipedia.org/wiki/Hugo_Assmann",
+      "timestamp": "20260503214720",
+      "checkedAt": "2026-12-26"
     },
     "https://pt.wikipedia.org/wiki/Teologia_da_liberta%C3%A7%C3%A3o": {
       "archiveUrl": "https://web.archive.org/web/20260714192610/https://pt.wikipedia.org/wiki/Teologia_da_liberta%C3%A7%C3%A3o",
@@ -495,6 +537,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:58:23.513Z"
     },
+    "https://www.commonwealmagazine.org/celam-and-vatican": {
+      "refId": "commonweal-santodomingo-1992",
+      "archiveUrl": "https://web.archive.org/web/20250808170757/https://www.commonwealmagazine.org/celam-and-vatican",
+      "timestamp": "20250808170757",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.cptnacional.org.br/publicacoes/noticias/geral/5830-carta-pastoral-nos-50-anos-da-primeira-carta-pastoral-de-pedro-casaldaliga-uma-igreja-da-amazonia-em-conflito-com-o-latifundio-e-a-marginalizacao-social": {
       "archiveUrl": "https://web.archive.org/web/20240525151445/https://www.cptnacional.org.br/publicacoes/noticias/geral/5830-carta-pastoral-nos-50-anos-da-primeira-carta-pastoral-de-pedro-casaldaliga-uma-igreja-da-amazonia-em-conflito-com-o-latifundio-e-a-marginalizacao-social",
       "timestamp": "20240525151445",
@@ -508,6 +556,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-20T11:58:17.071Z"
+    },
+    "https://www.eluniversal.com.co/colombia/2026/02/24/restos-de-camilo-torres-99-de-coincidencia-genetica-asegura-medicina-legal/": {
+      "refId": "eluniversal-torres-2026",
+      "archiveUrl": "https://web.archive.org/web/20260227121956/https://www.eluniversal.com.co/colombia/2026/02/24/restos-de-camilo-torres-99-de-coincidencia-genetica-asegura-medicina-legal/",
+      "timestamp": "20260227121956",
+      "checkedAt": "2026-12-26"
     },
     "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/boff-leonardo-1938-theologian": {
       "archiveUrl": "https://web.archive.org/web/20251206175954/https://www.encyclopedia.com/education/news-wires-white-papers-and-books/boff-leonardo-1938-theologian",
@@ -680,6 +734,12 @@
       "timestamp": "20260803100854",
       "checkedAt": "2026-08-03"
     },
+    "https://www.vanguardia.com/colombia/2026/02/16/seis-decadas-despues-identifican-y-entregan-los-restos-de-camilo-torres-restrepo/": {
+      "refId": "vanguardia-torres-2026",
+      "archiveUrl": "https://web.archive.org/web/20260216210740/https://www.vanguardia.com/colombia/2026/02/16/seis-decadas-despues-identifican-y-entregan-los-restos-de-camilo-torres-restrepo/",
+      "timestamp": "20260216210740",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080423_card-trujillo.html": {
       "archiveUrl": "https://web.archive.org/web/20260203142648/https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080423_card-trujillo.html",
       "timestamp": "20260203142648",
@@ -694,6 +754,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:57:15.049Z"
     },
+    "https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html": {
+      "refId": "vatican-francis-bio",
+      "archiveUrl": "https://web.archive.org/web/20261207152713/https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html",
+      "timestamp": "20261207152713",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/content/john-paul-ii/en/speeches/1979/january/documents/hf_jp-ii_spe_19790128_messico-puebla-episc-latam.html": {
       "archiveUrl": "https://web.archive.org/web/20260511062457/https://www.vatican.va/content/john-paul-ii/en/speeches/1979/january/documents/hf_jp-ii_spe_19790128_messico-puebla-episc-latam.html",
       "timestamp": "20260511062457",
@@ -707,6 +773,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-20T11:59:30.265Z"
+    },
+    "https://www.vatican.va/content/john-xxiii/la/speeches/1962/documents/hf_j-xxiii_spe_19621011_opening-council.html": {
+      "refId": "john23-opening-1962",
+      "archiveUrl": "https://web.archive.org/web/20261222080017/https://www.vatican.va/content/john-xxiii/la/speeches/1962/documents/hf_j-xxiii_spe_19621011_opening-council.html",
+      "timestamp": "20261222080017",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/content/leo-xiv/en/apost_exhortations/documents/20251004-dilexi-te.html": {
       "archiveUrl": "https://web.archive.org/web/20260716063937/https://www.vatican.va/content/leo-xiv/en/apost_exhortations/documents/20251004-dilexi-te.html",
