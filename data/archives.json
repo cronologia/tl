@@ -141,6 +141,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:57:01.891Z"
     },
+    "https://en.wikipedia.org/wiki/Clodovis_Boff": {
+      "refId": "wikipedia-clodovis-boff",
+      "archiveUrl": "https://web.archive.org/web/20251006092939/https://en.wikipedia.org/wiki/Clodovis_Boff",
+      "timestamp": "20251006092939",
+      "checkedAt": "2026-12-26"
+    },
     "https://en.wikipedia.org/wiki/Ernesto_Cardenal": {
       "archiveUrl": "https://web.archive.org/web/20260503214754/https://en.wikipedia.org/wiki/Ernesto_Cardenal",
       "timestamp": "20260503214754",
@@ -346,6 +352,12 @@
       "fresh": false,
       "checkedAt": "2026-07-20T11:58:26.952Z"
     },
+    "https://perspectivasonline.com/downloads/a-theology-of-human-joy-the-liberating-poetic-ludic-theology-of-rubem-alves-3/": {
+      "refId": "perspectivas-alves-joy",
+      "archiveUrl": "https://web.archive.org/web/20261025112535/https://perspectivasonline.com/downloads/a-theology-of-human-joy-the-liberating-poetic-ludic-theology-of-rubem-alves-3/",
+      "timestamp": "20261025112535",
+      "checkedAt": "2026-12-26"
+    },
     "https://pt.wikipedia.org/wiki/Comiss%C3%A3o_Pastoral_da_Terra": {
       "archiveUrl": "https://web.archive.org/web/20251118042439/https://pt.wikipedia.org/wiki/Comiss%C3%A3o_Pastoral_da_Terra",
       "timestamp": "20251118042439",
@@ -393,6 +405,12 @@
       "status": "200",
       "fresh": false,
       "checkedAt": "2026-07-20T11:59:13.924Z"
+    },
+    "https://sojo.net/magazine/october-1992/leonardo-boff-resigns-priesthood": {
+      "refId": "sojourners-boff-1992",
+      "archiveUrl": "https://web.archive.org/web/20251206181024/https://sojo.net/magazine/october-1992/leonardo-boff-resigns-priesthood",
+      "timestamp": "20251206181024",
+      "checkedAt": "2026-12-26"
     },
     "https://www.aciprensa.com/cardenales/biografias/lopez-trujillo": {
       "archiveUrl": "https://web.archive.org/web/20251108154512/https://www.aciprensa.com/cardenales/biografias/lopez-trujillo",
