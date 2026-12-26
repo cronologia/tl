@@ -99,10 +99,10 @@
     {
       "year": 1965,
       "date": "1965-06-27",
-      "dateVerified": true,
+      "dateVerified": false,
       "place": "Bogotá, Colombia",
       "title": "Camilo Torres laicized; leads the Frente Unido",
-      "text": "Having co-founded Latin America's first sociology faculty at the Universidad Nacional after studying at Louvain, Torres asked to be reduced to lay status amid conflict with Cardinal Concha and gave his final Mass at the Church of San Diego, devoting himself to the Frente Unido popular-front movement, whose newspaper of the same name first appeared on 26 August 1965. Months later he joined the ELN guerrilla. (Peoples Dispatch dates the final Mass to 24 June.)",
+      "text": "Having co-founded Latin America's first sociology faculty at the Universidad Nacional after studying at Louvain, Torres asked to be reduced to lay status amid conflict with Cardinal Concha and gave his final Mass at the Church of San Diego (27 June according to Wikipedia, 24 June according to Peoples Dispatch), devoting himself to the Frente Unido popular-front movement, whose newspaper of the same name first appeared on 26 August 1965. Months later he joined the ELN guerrilla.",
       "sources": [
         "banrepcultural-torres",
         "wikipedia-torres",
@@ -1121,7 +1121,7 @@
     },
     {
       "name": "Leo XIV (Robert Prevost)",
-      "role": "Pope from May 2025; spent decades as a missionary and served in the Peruvian diocese of Chiclayo from 2014 to 2023, as its bishop. Liberation theologians' expressions of hope about his pontificate, and his 'Dilexi te' (2025), are reported with debate about their significance.",
+      "role": "Pope from May 2025; spent decades as a missionary and served in the Peruvian diocese of Chiclayo from 2014 to 2023 and was its bishop. Liberation theologians' expressions of hope about his pontificate, and his 'Dilexi te' (2025), are reported with debate about their significance.",
       "dates": "b. 1955",
       "country": "USA / Peru / Vatican",
       "sources": [
