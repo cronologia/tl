@@ -42,3 +42,16 @@ test('cite.js and its stylesheet block ship with the template', () => {
   assert.match(css, /Citation previews \(core#119\)/);
   assert.match(css, /@media print \{ \.cite-pop \{ display: none/);
 });
+
+test('a copy found through a redirect says so, in the language of the page', () => {
+  const ref = { id: 'x', title: 'T', url: 'https://e.org/old', publisher: 'P', type: 'web' };
+  const say = (via, ui) => renderReference(ref, 1, { [ref.url]: { archiveUrl: `https://web.archive.org/web/2026/${via}`, timestamp: '20260101000000', via } }, ui);
+  assert.match(say('https://e.org/new', UI.en), /archived 2026-01-01<\/a> \(copy kept under another address of the page\)/);
+  assert.match(say('https://e.org/new', UI.es), /\(copia guardada en otra dirección de la página\)/);
+  assert.match(say('https://e.org/new', UI.pt), /\(cópia guardada em outro endereço da página\)/);
+  for (const same of ['https://e.org/old/', 'http://www.e.org/old']) assert.doesNotMatch(say(same, UI.en), /redirects/, `${same} is the same page`);
+});
+
+test('a citation marker carries no English tooltip', () => {
+  for (const lang of ['en', 'es', 'pt']) assert.doesNotMatch(renderPage(base, {}, { lang }), /title="Reference/);
+});

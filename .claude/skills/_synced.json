@@ -2,7 +2,7 @@
  "_comment": "GENERATED — vendored copies of cronologia/core skills/. Do not edit here; edit in cronologia/core and re-run core/tools/sync-skills.py. Verify with --check.",
  "source": "cronologia/core",
  "sourcePath": "skills/",
- "syncedAt": "2026-12-26",
+ "syncedAt": "2026-12-27",
  "tool": "core/tools/sync-skills.py",
  "skills": [
   {
@@ -12,8 +12,8 @@
   },
   {
    "name": "bootstrap-project",
-   "sha256": "55e6bd7456865c67788bedeab90906c484038c4feff028e95ad8128a5192dba0",
-   "bytes": 5415
+   "sha256": "bbbea93b3b72ac50d9eeb7149595c4d827d2c9340135b0cc9d5ff144e2e9f394",
+   "bytes": 6051
   },
   {
    "name": "corpus-search",
